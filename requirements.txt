@@ -1,0 +1,4 @@
+opencv-contrib-python
+numpy==1.26.4
+pymysql==1.1.0
+python-dotenv==1.0.1
